@@ -1281,7 +1281,7 @@ function AutoBar_SetupVisual()
 	local dockShiftY = AutoBar.display.dockShiftY;
 
 	if (AutoBar.display.docking == "CharacterMicroButton") then
-		AutoBarFrame:SetFrameStrata("HIGH");
+		AutoBarFrame:SetFrameStrata("DIALOG");
 		AutoBarAnchorFrameHandle:SetFrameStrata("DIALOG");
 --		AutoBar.UpdateTalentButton = UpdateTalentButton;
 --		UpdateTalentButton = function() return; end
@@ -1294,8 +1294,8 @@ function AutoBar_SetupVisual()
 --		MainMenuMicroButton:Hide();
 --		HelpMicroButton:Hide();
 	else
-		AutoBarFrame:SetFrameStrata("LOW");
-		AutoBarAnchorFrameHandle:SetFrameStrata("MEDIUM");
+		AutoBarFrame:SetFrameStrata("DIALOG");
+		AutoBarAnchorFrameHandle:SetFrameStrata("DIALOG");
 --		UpdateTalentButton = AutoBar.UpdateTalentButton;
 --		CharacterMicroButton:Show();
 --		SpellbookMicroButton:Show();
